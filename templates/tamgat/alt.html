@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>A/E Damgası</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body style="margin:0; padding:0; background:rgb(158, 244, 237); font-family:sans-serif;">
+
+  <!-- Navbar-->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light" style="width: 100%;">
+    <a class="navbar-brand" href="/templates/index.html"><b>Ürüŋbaş | 𐰇𐰼𐰭𐱈</b></a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item">
+          <a class="nav-link" style="color: black;" href="/templates/uesuekuen.html">Damgalar</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" href="#">Yazma Kuralları</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled">Test</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Kartı ortalamak için kapsayıcı -->
+  <div style="height: calc(100vh - 56px); display: flex; justify-content: center; align-items: center;">
+
+    <!-- Kart -->
+    <div
+      style="width:800px; height:400px; background:white; border-radius:16px; box-shadow:0 8px 20px rgba(0,0,0,0.1); display:flex; overflow:hidden;">
+
+      <!-- Sol taraf (bilgilendirme) -->
+      <div style="flex:1; padding:30px; display:flex; flex-direction:column; justify-content:flex-start;">
+        <div style="margin-bottom:10px;"><h3>Türkçe Romanizasyon: alt</h3></div>
+        <div style="margin-bottom:10px;"><h6>English Romanization: alt</h6></div>
+        <div style="margin-bottom:10px;"><h4>IPA / Telaffuz: /lt/</h4></div>
+        <div style="margin-bottom:10px;"><h3>Sınıf: Çift Ünsüz / Çift Samit</h3></div>
+        <br><br><br><br><br>
+        <div style="margin-bottom:10px;"><p>*Not: IPA gösteriliş %100 doğru olmayabilir, detaylı değil, kabataslaktır.</p></div>
+      </div>
+
+      <!-- Sağ taraf (görsel) -->
+      <div style="flex:1;">
+        <img src="/static/imgs/alt.png" alt="Görsel" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+
+    </div>
+  </div>
+
+</body>
+
+</html>
