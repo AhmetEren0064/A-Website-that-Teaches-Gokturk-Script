@@ -1,6 +1,8 @@
 # A Website that Teaches Gokturk Script
 This is an excellent site for learning the symbols of the Göktürk script. It includes Turkish and English romanizations and classifications of the symbols. You can also learn spelling rules, reinforced with visuals, in the spelling rules section.
 
+/*Also, the images of the symbols are my own design and belong to me.*/
+
 Symbols section:
 <img width="1913" height="793" alt="image" src="https://github.com/user-attachments/assets/32c30b36-880d-46a1-8035-5a891c97c3fd" />
 
